@@ -1,6 +1,6 @@
 # Common Troubleshooting
 
-## Saving Screenshots to a Network Share
+## Saving SnapX.db to a Network Share
 
 If you set SnapX's **PersonalFolder** to a network share, there are some important considerations to ensure reliability, especially when using SQLite.
 
