@@ -41,7 +41,7 @@ wine ShareX.exe
 - Extract the sxb file (it is a renamed zip file)
 
 > [!IMPORTANT]
-> You should place it in the configuration directory that it expects.
+> You should place the contents in the configuration directory that it expects.
 >
 > On **unsandboxed Linux/FreeBSD**, it's `~/.config/SnapX`
 >
