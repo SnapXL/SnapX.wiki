@@ -2,7 +2,7 @@
 
 SnapX currently does not have a working settings page. 
 
-Thus, you need to import your designed ShareX configuration in order to make SnapX use it.
+Thus, you need to import your desired ShareX configuration to make SnapX use it.
 
 > [!CAUTION]
 > You should have a backup of all your ShareX/SnapX data. \
