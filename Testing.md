@@ -5,8 +5,7 @@ SnapX currently does not have a working settings page.
 Thus, you need to import your desired ShareX configuration to make SnapX use it.
 
 > [!CAUTION]
-> You should have a backup of all your ShareX/SnapX data. \
-> I do mean it when I say the project isn't ready for use.
+> You should have a backup of all your ShareX/SnapX data.
 
 ## Setting up ShareX on Linux/macOS
 
