@@ -59,6 +59,12 @@ echo "deb [arch=any signed-by=/usr/share/keyrings/openrepo-snapx-deb.gpg] https:
 apt update
 ```
 
+## Package Install
+
+Run the following command as root:
+
+`sudo dnf install snapx-ui`
+
 ## Build Hosts
 
 SnapX is currently built on the last supported Fedora/Ubuntu release. Which, at the time of writing, is `Fedora 42`/`Ubuntu 24.04`. This is not based on the support matrix of .NET itself, but SnapX's support policy.
