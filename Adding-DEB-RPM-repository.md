@@ -11,8 +11,8 @@ echo """
 name=snapx-rpm-nightly
 baseurl=https://pkg.brycen.app/snapx-rpm-nightly
 enabled=1
-repo_gpgcheck=1
-gpgkey=https://pkg.brycen.app/snapx-rpm-nightly/public.gpg
+repo_gpgcheck=0
+gpgcheck=0
 """ > /etc/yum.repos.d/snapx-rpm-nightly.repo
 ```
 
@@ -28,8 +28,8 @@ echo """
 name=snapx-rpm
 baseurl=https://pkg.brycen.app/snapx-rpm
 enabled=1
-repo_gpgcheck=1
-gpgkey=https://pkg.brycen.app/snapx-rpm/public.gpg
+repo_gpgcheck=0
+gpgcheck=0
 """ > /etc/yum.repos.d/snapx-rpm.repo
 ```
 
@@ -63,7 +63,14 @@ apt update
 
 Run the following command as root:
 
+On RPM-based distros (e.g. Fedora):
+
 `sudo dnf install snapx-ui`
+
+On DEB-based distros (e.g. Ubuntu):
+
+`sudo apt install snapx-ui`
+
 
 ## Build Hosts
 
